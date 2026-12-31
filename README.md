@@ -1,2 +1,2 @@
-# moyu.github.io
-blog
+欢迎来到MOYUのblog
+这里记录着一位学生的诚意
